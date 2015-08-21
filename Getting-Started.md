@@ -15,6 +15,7 @@ The following tools are used to compile and simulate the SATA stack:
 # Running Cocotb
 
 Change to the 'test' directory and run 'make'
+
 `cd /path/to/nysa-sata/test/`
 
 Run Cocotb
@@ -29,10 +30,10 @@ This will open up GTKWave with the wave forms that were used to debug the SATA s
 
 # Enabling/Disabling Tests
 
-The simulation takes a little while to run, in order to reduce the time certain tests have been disabled. To modify which test to enable and disable open up the file 'test/test_sata.py'
+The simulation takes a little while to run, in order to reduce the time certain tests have been disabled. In order to change which test are enabled or disabled open up the file 'test/test_sata.py'
 
-in it you will find functions which the following decorators `@cocotb.test(skip = True)`
-To enable a test set the 'skip' value to false.
+In it you will find functions with the following decorator `@cocotb.test(skip = True)`
+to enable a test set the 'skip' value to false.
 
 Currently the following tests are available:
 * Bootup Test (Starts up the SATA Stack)
@@ -48,4 +49,13 @@ I haven't spent the energy figuring out how Cocotb orders the tests but it is no
 
 ![Test IDs in GTK Wave](https://github.com/CospanDesign/nysa-sata/blob/master/doc/images/cocotb%20test%20id.png?raw=true)
 
+A mapping of the the test and ids are as follows:
 
+* 0: Bootup Test
+* 1: Short write test
+* 2: Short read test
+* 3: Long write test
+* 4: Long read test
+* 5: Long write test with easy back pressure
+* 7: Long write test with hard back pressure
+* 8: Long write with hard back pressure then long read test
