@@ -46,4 +46,6 @@ Currently the following tests are available:
 
 I haven't spent the energy figuring out how Cocotb orders the tests but it is not in the order it is written so it can be hard to identify which test is actually being run. In order to help the user find the running test there is a value called 'test_id' and it changed for each test. This value can be viewed in GTKWave.
 
+![Test IDs in GTK Wave](https://github.com/CospanDesign/nysa-sata/blob/master/doc/images/cocotb%20test%20id.png?raw=true)
+
 
