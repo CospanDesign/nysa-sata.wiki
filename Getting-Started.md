@@ -6,7 +6,7 @@ The following tools are used to compile and simulate the SATA stack:
 
 * [iverilog](http://iverilog.icarus.com/) A verilog simulator and synthesis tool
 * [GTKWave](http://gtkwave.sourceforge.net/) A waveform viewer and is used to visual the logic wave forms
-* [Cocotb](https://github.com/potentialventures/cocotb) A tool that employs Python to exercise verilog cores, this requires [https://www.python.org/](Python)
+* [Cocotb](https://github.com/potentialventures/cocotb) A tool that employs Python to exercise verilog cores, this requires [Python](https://www.python.org/)
 
 # Clone the SATA repository
 
@@ -33,7 +33,7 @@ This will open up GTKWave with the wave forms that were used to debug the SATA s
 The simulation takes a little while to run, in order to reduce the time certain tests have been disabled. In order to change which test are enabled or disabled open up the file 'test/test_sata.py'
 
 In it you will find functions with the following decorator `@cocotb.test(skip = True)`
-to enable a test set the 'skip' value to false.
+to enable a test set the 'skip' value to `False`.
 
 Currently the following tests are available:
 * Bootup Test (Starts up the SATA Stack)
