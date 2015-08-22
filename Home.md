@@ -1,4 +1,4 @@
-Welcome to the nysa-sata wiki!e S
+Welcome to the nysa-sata wiki!
 
 Here you will find documentation to help you get started working with the stack, how to interface FPGA gigabit transceivers with the stack and how to interface your code with the stack.
 
