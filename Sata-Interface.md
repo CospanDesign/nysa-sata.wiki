@@ -117,8 +117,6 @@ A more detailed description of the data interface is described in the appendix
       * user_features: 0x00 (Clear the sub command)
       * hard_drive_command: 0x27 (Max LBA)
 
-## Platform Specific Signals
-
 # Appendix
 
 
